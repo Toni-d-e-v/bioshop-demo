@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-05-23T12:13:24.480Z",
+  "files": [
+    "Header.tsx",
+    "Footer.tsx",
+    "Hero.tsx",
+    "ProductCard.tsx",
+    "ThemeBlock.tsx",
+    "FeaturedSection.tsx",
+    "BadgeStrip.tsx",
+    "Breadcrumb.tsx",
+    "CategoryStrip.tsx",
+    "CartDrawer.tsx"
+  ]
+}
